@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="CustomerManagementTDD.Tests/CustomerManagementTDD.Tests.csproj" />
+  <Project Path="CustomerManagementTDD/CustomerManagementTDD.csproj" />
+</Solution>
